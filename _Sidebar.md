@@ -1,1 +1,1 @@
-[Entregas](youtube.com)
+[Entregas](https://github.com/macuduranti/IDS_200016/wiki/Entregas)
