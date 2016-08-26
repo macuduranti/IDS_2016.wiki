@@ -7,4 +7,4 @@ Bienvenidas guachias!
 * Mess.gemas
 
 ## Sexxxiones
-[Entregas]()
+[Entregas](https://github.com/macuduranti/IDS_200016/wiki/Entregas)
