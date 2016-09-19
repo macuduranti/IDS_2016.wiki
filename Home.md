@@ -1,7 +1,7 @@
 # Masshovel & Hardanti
 
 ## Integrantes
-* Barría Boldrini, Misael (misaelbarriab@gmail.com)
+* Barría Boldrini, Misael (misael.barria@hotmail.com)
 * Duranti, Máximo (macuduranti@gmail.com)
 * Palavecino, Facundo (facundo6991@gmail.com)
 
