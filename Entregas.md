@@ -1,5 +1,3 @@
-### Acá irian las entregas, amiguito
+### Acá irian las entregas
 ## Entrega 1
 Ups! Todavía no hay nada aquí!
-
-[Descargar](http://tumama.com/)
