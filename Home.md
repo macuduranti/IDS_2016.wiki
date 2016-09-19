@@ -1,10 +1,9 @@
-# Benvenutti a tutti ragazzi!
-Bienvenidas guachias!
+# Masshovel & Hardanti
 
 ## Integrantes
-* Mac
-* El palusa
-* Mess.gemas
+* Barría Moldrini, Misael (misael.barria@hotmail.com)
+* Duranti, Máximo (macu.duranti@gmail.com)
+* Palavecino, Facundo (facundo6991@gmail.com)
 
-## Sexxxiones
+## Secciones
 [Entregas](https://github.com/macuduranti/IDS_200016/wiki/Entregas)
