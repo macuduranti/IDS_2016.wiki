@@ -1,4 +1,3 @@
-### Acá irian las entregas
 ## Entrega 1
 * [SRS](https://docs.google.com/document/d/12CD-PO12O_CxFTvzntTzBxDkwwHYXzTihhosKnMYmRs/edit?usp=sharing)
 * [Cuestionario](https://drive.google.com/file/d/0B_N0CnhL7bS5bE9VX1lOcDhQX0U/view?usp=sharing)
