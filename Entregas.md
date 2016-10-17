@@ -8,6 +8,6 @@
 * [Pila] (https://www.pivotaltracker.com/n/projects/1874473)
 * [DER] (https://drive.google.com/file/d/0B0_UtreSW9S6S1VXbV80Z3Q4RFU/view?usp=sharing)
 
-## Entrega 2
+## Entrega 3
 * [PGP] (https://docs.google.com/document/d/1MvaJE5rnGCCs3eO0Tkdcv1_zCp58mmPmPmPtefVasN4/edit?usp=sharing)
 
