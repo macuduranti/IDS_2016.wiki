@@ -6,7 +6,7 @@
 
 ## Entrega 2
 * [Pila] (https://www.pivotaltracker.com/n/projects/1874473)
-* [DER - Corrección] (https://drive.google.com/open?id=0B_N0CnhL7bS5dEdpOFNLa2E4QVU)
+* [DER - Corrección] (https://drive.google.com/open?id=0B_N0CnhL7bS5Q3FpR1B0LVM0XzQ)
 
 ## Entrega 3
 * [PGP] (https://docs.google.com/document/d/1MvaJE5rnGCCs3eO0Tkdcv1_zCp58mmPmPmPtefVasN4/edit?usp=sharing)
