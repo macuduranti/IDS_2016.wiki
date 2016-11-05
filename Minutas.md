@@ -5,3 +5,7 @@
 ### 03/11/16
 
 - Avanzamos sobre documentos de Riesgos e Interfaz; identificando, priorizando y diviendo los responsables de resolver los riesgos, además de discutir de que manera se realizará la interfaz gráfica del proyecto
+
+#### 05/11/16
+
+- Empezamos la codificación de las historias de usuario. Se avanzó sobre el registro de usuarios, inicios y cerrados de sesión; también sobre las gauchadas y el listado disponible para cualquier tipo de usuario. Se incorporó Bootstrap al proyecto.
