@@ -11,3 +11,6 @@
 ## Entrega 3
 * [PGP] (https://docs.google.com/document/d/1MvaJE5rnGCCs3eO0Tkdcv1_zCp58mmPmPmPtefVasN4/edit?usp=sharing)
 
+## Entrega 4
+* [Riesgos] (https://docs.google.com/document/d/1Yu-KuVwSFUTUA10pAWNqcrqYL6exmXLgNt4ju69swIY/edit?usp=sharing
+)
