@@ -6,3 +6,6 @@
 
 ### 05/11/16
 - Empezamos la codificación de las historias de usuario. Se avanzó sobre el registro de usuarios, inicios y cerrados de sesión; también sobre las gauchadas y el listado disponible para cualquier tipo de usuario. Se incorporó Bootstrap al proyecto.
+
+### 06/11/16
+- Hemos avanzado sobre las historias de usuario relacionadas a los logros.
