@@ -9,3 +9,4 @@
 
 ### 06/11/16
 - Hemos avanzado sobre las historias de usuario relacionadas a los logros.
+- Se completó el documento sobre "Riesgos".
