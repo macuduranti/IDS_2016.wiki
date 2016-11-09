@@ -1,3 +1,4 @@
+### Scrum Master del primer sprint: Facundo Palavecino
 ### 02/11/16
 - Creamos el repositorio
 
