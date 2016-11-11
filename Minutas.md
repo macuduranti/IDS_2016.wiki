@@ -14,5 +14,6 @@
 
 ### 09/11/16
 - Afinamos los últimos detalles de las historias de usuario, más que nada en la interfaz gráfica.
+
 ### 10/11/16
 - Completamos la interfaz gráfica provisoria de todo lo implementado.
