@@ -17,3 +17,10 @@
 
 ### 10/11/16
 - Completamos la interfaz gráfica provisoria de todo lo implementado.
+
+
+### Scrum Master (2do Sprint): Barria Boldrini Misael
+
+### 15/11/16
+- Agregado recuperar password a la cuenta de usuario y validación de mail al registrarse.
+- Las historias de usuario de crear, modificar y eliminar logro del sprint anterior fueron arregladas. 
