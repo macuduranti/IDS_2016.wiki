@@ -24,3 +24,7 @@
 ### 15/11/16
 - Agregado recuperar password a la cuenta de usuario y validación de mail al registrarse.
 - Las historias de usuario de crear, modificar y eliminar logro del sprint anterior fueron arregladas. 
+
+### 16/11/16
+- Agregado permisos a las paginas que requieran ser un tipo de usuario en particular.
+- Implementado alta/baja de favores. 
