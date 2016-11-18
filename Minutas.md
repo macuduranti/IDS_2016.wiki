@@ -28,3 +28,7 @@
 ### 16/11/16
 - Agregado permisos a las paginas que requieran ser un tipo de usuario en particular.
 - Implementado alta/baja de favores. 
+
+### 17/11/16
+- Agregado eliminar y editar usuario.
+- Implementado modelo y controlador de compras.
