@@ -32,3 +32,13 @@
 ### 17/11/16
 - Agregado eliminar y editar usuario.
 - Implementado modelo y controlador de compras.
+
+### 18/11/16
+- Corrección de algunas vistas.
+
+### 19/11/16
+- Agregado de postulaciones y comentarios.
+
+### 20/11/16
+- Agregado 'ver perfiles de usuario'.
+- Corrección de algunas vistas.
