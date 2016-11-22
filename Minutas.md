@@ -42,3 +42,9 @@
 ### 20/11/16
 - Agregado 'ver perfiles de usuario'.
 - Corrección de algunas vistas.
+
+### 21/11/16
+- Alta de comentarios.
+- Alta/baja de postulaciones.
+- Agregada vista de gauchadas.
+- Implementado el sistema de compra de puntos.
