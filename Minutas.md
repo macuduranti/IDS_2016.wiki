@@ -49,13 +49,13 @@
 - Agregada vista de gauchadas.
 - Implementado el sistema de compra de puntos.
 
-## 23/11/16
+### 23/11/16
 - Agregado postulación a gauchada.
 - Agregado elegir candidato para resolver gauchada.
 - Agregado lógica para elegir a postulantes.
 - Agregado notificaciones para el elegido a resolver una gauchada.
 
-## 24/11/16
+### 24/11/16
 - Se puso la lista de gauchadas como pagina inicial.
 - Se contemplaron los accesos no autorizados.
 - Se arreglaron los últimos detalles y se subió a Heroku.
