@@ -63,5 +63,6 @@
 ## Scrum Master (3er Sprint): Duranti Máximo
 #### 25/11/16
 - Se realizó la planificación del sprint
+
 #### 26/11/16
 - Se trabajo en el diseño
