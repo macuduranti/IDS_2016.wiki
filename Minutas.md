@@ -72,25 +72,25 @@
 - Cambio de la navbar
 - Arreglo de errores de diseño
 
-### 28/11/16
+#### 28/11/16
 - Se modifico la timezone del proyecto para que los horarios coincidan con los de Buenos Aires
 - Agregado botón para eliminar filtros
 
-### 30/11/16
+#### 30/11/16
 - Se comenzó a trabajar con los reportes de administrador
 
-### 02/12/16
+#### 02/12/16
 - Se finalizaron los reportes
 - Se acomodaron cosas de la vista de logros y su creación
 
-### 04/12/16
+#### 04/12/16
 - Implementado el listado de gauchadas resueltas (en el perfil publico) y postulaciones pendientes (privado para cada usuario)
 - Se hizo una prueba en heroku para prevenir errores a último momento
 
-### 05/12/16
+#### 05/12/16
 - Se comenzó a trabajar en las respuestas a comentarios.
 
-### 06/12/16
+#### 06/12/16
 - Respuestas a comentarios funcionando.
 - Comienzo de implementación de marcado de gauchada como resuelta
 - Se comenzaron a resolver los bugs del sprint anterior
