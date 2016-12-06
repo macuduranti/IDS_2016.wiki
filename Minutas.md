@@ -89,6 +89,7 @@
 
 #### 05/12/16
 - Se comenzó a trabajar en las respuestas a comentarios.
+- Baja de comentarios.
 
 #### 06/12/16
 - Respuestas a comentarios funcionando.
