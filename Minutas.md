@@ -95,3 +95,4 @@
 - Respuestas a comentarios funcionando.
 - Comienzo de implementación de marcado de gauchada como resuelta
 - Se comenzaron a resolver los bugs del sprint anterior
+- Se resolvió el bug de agregar nombre de titular a la tarjeta en las compras
