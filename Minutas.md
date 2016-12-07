@@ -96,3 +96,9 @@
 - Comienzo de implementación de marcado de gauchada como resuelta
 - Se comenzaron a resolver los bugs del sprint anterior
 - Se resolvió el bug de agregar nombre de titular a la tarjeta en las compras
+
+#### 07/12/16
+- Finalizada la implementación de marcado de gauchada como resuelta
+- Se resolvió el bug de el campo de comentario obligatorio para postulaciones
+- Se retocaron detalles finales
+- Se preparo para la demo, subido a heroku
